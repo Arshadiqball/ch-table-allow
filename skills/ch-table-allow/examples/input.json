@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "invoice_events",
+    "invoice_daily"
+  ],
+  "used": [
+    "invoice_events"
+  ]
+}
